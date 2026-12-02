@@ -2,7 +2,7 @@ const siteUrl = "https://teppanyaki-sumiyaki-saito.vercel.app/";
 
 const store = {
   name: "鉄板焼 炭焼 さいとう",
-  fullName: "鉄板焼 炭焼 さいとう｜Teppanyaki Restaurant",
+  fullName: "鉄板焼 炭焼 さいとう",
   englishName: "Teppanyaki Sumiyaki Saito",
   address: "〒106-0032 東京都港区六本木6-1-6 ザクセンビル6F",
   phone: "03-6455-5155",
@@ -225,7 +225,7 @@ const restaurantJsonLd = {
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "@id": `${siteUrl}#restaurant`,
-  name: store.name,
+  name: "鉄板焼 炭焼 さいとう",
   alternateName: [store.fullName, store.englishName, "鉄板焼炭焼さいとう"],
   description:
     "六本木駅3番出口から徒歩1分。黒毛和牛、海鮮、季節の野菜を鉄板焼と備長炭の炭焼で提供するレストラン。",
@@ -314,7 +314,7 @@ export default function Home() {
         <div className="heroContent wrap">
           <div className="heroCopy">
             <p className="kicker">ROPPONGI · TOKYO</p>
-            <h1><small>鉄板焼 炭焼</small>さいとう<small>TEPPANYAKI SUMIYAKI SAITO</small></h1>
+            <h1 className="google-store-title">{"鉄板焼 炭焼 さいとう"}</h1>
             <p className="heroLead">
               黒毛和牛、海鮮、季節の野菜。
               <br />
@@ -428,7 +428,7 @@ export default function Home() {
             <p>ご予約・ご来店前には、祝日営業や臨時休業を店舗へご確認ください。</p>
           </div>
 
-          <dl className="infoTable">
+          <dl className="infoTable"><div className="google-store-name-row"><dt>店名</dt><dd>{"鉄板焼 炭焼 さいとう"}</dd></div>
             <div><dt>正式店名</dt><dd>{store.fullName}<small>{store.englishName}</small></dd></div>
             <div><dt>業態</dt><dd>鉄板焼・炭焼レストラン／和牛・海鮮</dd></div>
             <div><dt>所在地</dt><dd>{store.address}</dd></div>
@@ -555,7 +555,7 @@ export default function Home() {
       <footer className="footer">
         <div className="footerTop wrap">
           <div>
-            <p className="footerName">鉄板焼 炭焼<br /><b>さいとう</b></p>
+            <p className="footerName google-store-brand">{"鉄板焼 炭焼 さいとう"}</p>
             <p className="footerEnglish">TEPPANYAKI SUMIYAKI SAITO</p>
           </div>
           <div className="footerContact">
@@ -570,7 +570,7 @@ export default function Home() {
           </div>
         </div>
         <div className="footerBottom wrap">
-          <p>鉄板焼 炭焼 さいとう｜Teppanyaki Restaurant</p>
+          <p>{"鉄板焼 炭焼 さいとう"}</p>
           <a href="#top">PAGE TOP ↑</a>
         </div>
       </footer>
