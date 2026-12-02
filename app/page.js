@@ -288,7 +288,7 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
-      <header className="hero" id="top">
+      <header className="hero refreshHero" id="top"><img className="refreshHeroPhoto" src="/images/refresh-hero.jpg" alt="鉄板焼炭焼さいとうの店舗写真" width="1179" height="1394" fetchPriority="high" />
         <nav className="nav wrap" aria-label="メインナビゲーション">
           <a className="brand" href="#top" aria-label="ページ上部へ">
             <span className="brandMark">齋</span>
@@ -314,11 +314,7 @@ export default function Home() {
         <div className="heroContent wrap">
           <div className="heroCopy">
             <p className="kicker">ROPPONGI · TOKYO</p>
-            <h1>
-              鉄板の熱、
-              <br />
-              炭の香り。
-            </h1>
+            <h1><small>鉄板焼 炭焼</small>さいとう<small>TEPPANYAKI SUMIYAKI SAITO</small></h1>
             <p className="heroLead">
               黒毛和牛、海鮮、季節の野菜。
               <br />
@@ -376,7 +372,7 @@ export default function Home() {
             <p><span>03</span>黒毛和牛<br /><em>Kuroge Wagyu</em></p>
             <p><span>04</span>海鮮<br /><em>Seafood</em></p>
           </div>
-        </section>
+        </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="鉄板焼炭焼さいとうの料理・店内写真" width="1179" height="874" loading="lazy" /><figcaption>鉄板焼炭焼さいとう</figcaption></figure>
 
         <section className="menuSection section" id="menu">
           <div className="wrap">
@@ -476,25 +472,6 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="faqSection section wrap" id="faq">
-          <div className="sectionLabel">
-            <span>05</span>
-            <p>FAQ</p>
-          </div>
-          <div className="sectionHeading">
-            <p className="eyebrow">BEFORE YOUR VISIT</p>
-            <h2>よくある質問</h2>
-          </div>
-          <div className="faqList">
-            {faqs.map(([question, answer], index) => (
-              <details key={question} open={index === 0}>
-                <summary><span>{String(index + 1).padStart(2, "0")}</span>{question}<i /></summary>
-                <p>{answer}</p>
-              </details>
-            ))}
-          </div>
-        </section>
-
         <section className="englishSection section" id="english" lang="en">
           <div className="wrap">
             <div className="sectionLabel sectionLabelLight">
@@ -521,6 +498,25 @@ export default function Home() {
               <div><dt>SEATING</dt><dd>Counter seats, table seats and private rooms. Conditions may apply to private-room bookings.</dd></div>
               <div><dt>LANGUAGE MENU</dt><dd>The official FAQ states that foreign-language menus are available. Please ask the restaurant which languages are currently offered.</dd></div>
             </dl>
+          </div>
+        </section>
+
+        <section className="faqSection section wrap" id="faq">
+          <div className="sectionLabel">
+            <span>05</span>
+            <p>FAQ</p>
+          </div>
+          <div className="sectionHeading">
+            <p className="eyebrow">BEFORE YOUR VISIT</p>
+            <h2>よくある質問</h2>
+          </div>
+          <div className="faqList">
+            {faqs.map(([question, answer], index) => (
+              <details key={question} open={index === 0}>
+                <summary><span>{String(index + 1).padStart(2, "0")}</span>{question}<i /></summary>
+                <p>{answer}</p>
+              </details>
+            ))}
           </div>
         </section>
 
@@ -554,7 +550,7 @@ export default function Home() {
             </div>
           </details>
         </section>
-      </main>
+      <section className="refreshClosing"><p>鉄板焼炭焼さいとう</p><h2>ご来店の前に。</h2><div><a href="https://www.tablecheck.com/shops/sumiyaki-saito/reserve">予約・店舗案内</a><a href="tel:0364555155">03-6455-5155</a></div></section></main>
 
       <footer className="footer">
         <div className="footerTop wrap">
